@@ -1,0 +1,4 @@
+# FUNDING.yml par défaut pour tous les dépôts du compte benmoussa-younes.
+# À pousser dans un dépôt public nommé « .github » (racine ou .github/).
+github: [benmoussa-younes]
+custom: ["https://bit-crafts.com"]
