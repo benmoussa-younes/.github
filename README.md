@@ -14,8 +14,7 @@ the account's default community files such as `.github/FUNDING.yml`.
 
 ## Get started
 
-Nothing to install: GitHub reads the default files directly. To inspect or fork
-the tree:
+Nothing to install: GitHub reads the default files directly. To inspect the tree:
 
 ```sh
 git clone https://github.com/benmoussa-younes/.github.git
