@@ -14,8 +14,7 @@ the account's default community files such as `.github/FUNDING.yml`.
 
 ## Get started
 
-Nothing to install: GitHub reads the default files directly. To inspect or fork
-the tree:
+Nothing to install: GitHub reads the default files directly. To inspect the tree:
 
 ```sh
 git clone https://github.com/benmoussa-younes/.github.git
@@ -24,8 +23,9 @@ git status
 ls .github
 ```
 
-A default file is placed under `.github/` in this repository and takes effect
-for every public repository of the account that does not override it.
+Community defaults such as `CONTRIBUTING.md` live at the repository root, while
+`.github/FUNDING.yml` lives under `.github/`; they take effect for every public
+repository of the account that does not override them.
 
 ## Help
 
@@ -34,10 +34,9 @@ for every public repository of the account that does not override it.
 
 ## Contributing
 
-- The repository is fork-only: external contributions are not accepted, and
-  issues and discussions stay off.
-- Changes are made by the maintainer; a fork is the supported way to adapt the
-  defaults.
+- The repository is maintained by the owner and published for reading;
+  external contributions are not accepted, and issues and discussions stay off.
+- Workflow: [`CONTRIBUTING.md`](CONTRIBUTING.md)
 - Security reports: the affected project's `SECURITY.md`, never a public issue.
 
 ## Maintainers
